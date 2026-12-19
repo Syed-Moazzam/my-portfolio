@@ -17,7 +17,7 @@ import tradesocialMobile3 from "../assets/images/mobile-projects/tradesocial-3.p
 import h2otoMobile1 from "../assets/images/mobile-projects/h2oto-1.png";
 import h2otoMobile2 from "../assets/images/mobile-projects/h2oto-2.png";
 import ephluxIcon from '../assets/images/company-assets/ephlux-icon.jpg';
-import ahoyIcon from '../assets/images/company-assets/ahoy-icon.png';
+import epicmetryIcon from '../assets/images/company-assets/epicmetry-icon.png';
 import centroxIcon from '../assets/images/company-assets/centrox-icon.jpeg';
 import ianconIcon from '../assets/images/company-assets/iancon-icon.jpeg';
 
@@ -145,8 +145,8 @@ export const mobileProjectsArray = [
 export const experiencesArray = [
     {
         title: "Senior Software Engineer",
-        company_name: "AHOY Tech",
-        icon: ahoyIcon,
+        company_name: "EpicMetry",
+        icon: epicmetryIcon,
         iconBg: "#383E56",
         date: "Apr. 2025 - Present",
         points: [
